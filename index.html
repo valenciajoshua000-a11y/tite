@@ -1,0 +1,45 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pro Memory Card Game</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1> Memory card game</h1>
+  <p class="sub">Match all pairs as fast as you can!</p>
+
+  <div class="game-board" id="board"></div>
+  
+  <div class="info">
+    <p>Moves: <span id="moves">0</span></p>
+    <p>Matches: <span id="matches">0</span></p>
+    <p>Time: <span id="time">0</span>s</p>
+  </div>
+
+  <div class="controls">
+    <button onclick="restartGame()">Restart</button>
+    <select onchange="setDifficulty(this.value)">
+      <option value="8">Easy</option>
+      <option value="10">Medium</option>
+      <option value="12">Hard</option>
+    </select>
+  </div>
+</div>
+
+<div class="win-screen" id="win">
+  <div class="win-box">
+    <h2>🎉 You Win!</h2>
+    <p id="finalStats"></p>
+    <button onclick="restartGame()">Play Again</button>
+  </div>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
